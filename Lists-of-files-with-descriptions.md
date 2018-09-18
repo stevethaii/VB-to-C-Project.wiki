@@ -5,6 +5,8 @@ The description of all files in VB.net
 
 -	Lib is the library of files from Microsoft that helps  running the program in either Window or Mac
 
+![image](https://user-images.githubusercontent.com/42259144/45661561-5483eb00-bb41-11e8-89fa-93b82e0e0d3c.png?raw=true)
+
 -	Src contain VB files that are project item files written in the Visual Basic language (ASCII text format) or OOP (object-oriented programming) language by using .NET Framework. This file has VB files about DeploymentController, DiscoveryController, EndingGameController, GameLogic, Model files 
 
 ![image](https://user-images.githubusercontent.com/42259144/45660697-6c597000-bb3d-11e8-8c1e-196a329f1d76.png?raw=true))
