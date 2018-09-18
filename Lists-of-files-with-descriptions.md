@@ -9,4 +9,7 @@ The description of all files in VB.net
 
 -	Src contain VB files that are project item files written in the Visual Basic language (ASCII text format) or OOP (object-oriented programming) language by using .NET Framework. This file has VB files about DeploymentController, DiscoveryController, EndingGameController, GameLogic, Model files 
 
+![image](https://user-images.githubusercontent.com/42259144/45661599-885f1080-bb41-11e8-86cd-188bc6f7c83d.png?raw=true)
+
+
 ![image](https://user-images.githubusercontent.com/42259144/45660697-6c597000-bb3d-11e8-8c1e-196a329f1d76.png?raw=true))
