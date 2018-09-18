@@ -1,7 +1,7 @@
 The description of all files in VB.net
--	Resources: it contains the resources such as: animations, bundles, fonts, images, panels, sounds and icon of Swingame
+-	Resources contains the resources such as: animations, bundles, fonts, images, panels, sounds and icon of Swingame
 
--	Lib is the library of files from Microsoft that can help to run the program in Window or Mac
+-	Lib is the library of files from Microsoft that helps  running the program in either Window or Mac
 
 -	Src contain VB files that are project item files written in the Visual Basic language (ASCII text format) or OOP (object-oriented programming) language by using .NET Framework. This file has VB files about DeploymentController, DiscoveryController, EndingGameController, GameLogic, Model files 
 
