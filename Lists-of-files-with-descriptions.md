@@ -1,4 +1,4 @@
-The description of all files in VB.net
+The descriptions of all files in VB.net
 -	Resources contain the resources such as: animations, bundles, fonts, images, panels, sounds and icon of Swingame
 
 ![image](https://user-images.githubusercontent.com/42259144/45661466-02db6080-bb41-11e8-9bf0-ce60257954d2.png?raw=true) 
